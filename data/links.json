@@ -1457,7 +1457,7 @@
         "ios"
       ],
       "last_modify": "2026-10-02",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/a4/f5/baa4f52d-8c41-5dc0-7089-e3bea7ed69ad/App_Icon-marketing.lsr/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/36/b3/8c36b363-3865-63d6-ab6e-82dd87cbb60e/App_Icon-marketing.lsr/120x120bb-80.png"
     },
     "UqEC1ibq": {
       "app_name": "Facebook Light",
@@ -3781,11 +3781,11 @@
     },
     "Oktj0iKv": {
       "app_name": "ownCloud - File Sync and Share",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-01",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ec/f3/98ecf3bc-08d9-7eba-1a92-f4c94d0f2b19/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "a4jRO20r": {
@@ -5312,11 +5312,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-27",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/7c/a1/4f7ca1bf-e086-e84c-396a-89ec81fd0e79/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "OTGrzX7C": {
@@ -5952,11 +5952,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl.",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/b9/68/6fb968bb-ace9-7033-34bd-202d32019f45/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "jtBRluFe": {
@@ -6254,7 +6254,7 @@
         "tvos"
       ],
       "last_modify": "2026-01-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/f4/5a/a6f45a43-6ad9-14b0-097b-6568ae198931/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/61/41/d361411a-940f-5163-f322-4bd73a61dd48/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "6Ya9E8jU": {
       "app_name": "Zombies Endless",
@@ -6731,7 +6731,7 @@
     },
     "IOgbaxds": {
       "app_name": "酷狗概念版-酷狗音乐畅听过亿歌曲",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -6849,11 +6849,11 @@
     },
     "WHIbsose": {
       "app_name": "Caffeine Utility",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-12",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/91/04/53910405-af18-4e55-c143-8b2deff7502d/Caffeine-0-0-85-220-0-0-6-0-2x.png/120x120bb-80.png"
     },
     "CLwjLxWl": {
@@ -6944,7 +6944,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/c5/e6/7ec5e645-80f3-38e0-2d97-8a2625e70a79/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/d1/c1/06d1c111-53eb-d404-8e6a-bb3d7ebe0323/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -7011,11 +7011,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Copilot",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/93/26/529326bd-3ff4-a1c0-c2eb-a61822dc93a1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7229,11 +7229,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24",
+      "last_modify": "2026-11-29",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/2c/71/d52c71da-feec-535e-d609-23016e1d017f/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "kBS5mVao": {
@@ -7392,7 +7392,7 @@
     },
     "TX83Mn7J": {
       "app_name": "知乎",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7419,7 +7419,7 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器-主打纯净极简浏览",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
