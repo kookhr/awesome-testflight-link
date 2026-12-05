@@ -230,7 +230,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/9b/5e/a49b5e18-62a6-bf7c-5869-cbf7c0d2b87c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/63/1e/b1631ed9-6327-6cb0-1a2f-eeb7806007e8/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/120x120bb-80.png"
     },
     "UuNbE9lN": {
       "app_name": "Amazon Flex",
@@ -572,7 +572,7 @@
         "ios"
       ],
       "last_modify": "2026-11-26",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/45/d7/e645d780-5a14-9b71-df25-135d404d5a03/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/a5/3c/28a53cc5-d5c4-9af3-2771-e4a837bff6a4/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/120x120bb-80.png"
     },
     "Wq7G1vFL": {
       "app_name": "Booklover",
@@ -1108,12 +1108,12 @@
     },
     "kpKtyijY": {
       "app_name": "Dark Noise: Ambient Sounds",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-09-19",
+      "last_modify": "2026-12-05",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/cc/bb/d5ccbb60-c80e-e44d-1e4d-17d807c618fe/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "oyTaqKjv": {
@@ -1475,7 +1475,7 @@
         "ios"
       ],
       "last_modify": "2026-12-03",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/0b/f1/c40bf14c-9f6a-857d-3072-2d909fe76f09/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/71/18/fc711899-d86e-6700-d728-91db6be96ff5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -6352,7 +6352,7 @@
         "ios"
       ],
       "last_modify": "2026-05-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/da/5e/5cda5e4d-cb17-9401-3692-920661d9cda7/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/c6/91/30c691ed-30b7-df14-b4b1-3e92a1924dc4/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wA5dBeFr": {
       "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
@@ -6745,7 +6745,7 @@
         "ios"
       ],
       "last_modify": "2026-08-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/c6/30/c4c630c3-63c3-b313-68e6-247627681483/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/50/23/e0502340-f59f-2e3b-3a80-481e03c7c3f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告 AI 自动记账 & 预算 & 资产管理",
@@ -6872,7 +6872,7 @@
         "ios"
       ],
       "last_modify": "2026-12-04",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/b3/81/3fb3811e-053f-a027-5ba5-dae03ab8207e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/14/49/bd144903-ffba-30cd-ee8f-4a22c6e84dcd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Sq8bYSnJ": {
       "app_name": "Duolingo: Learn Languages",
@@ -6921,11 +6921,11 @@
     },
     "LPQmtkUs": {
       "app_name": "Google Chrome",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-02",
+      "last_modify": "2026-12-05",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/18/de/a018deef-e02e-06ad-64c4-34c13f2e8670/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "pm1jk978": {
@@ -6935,7 +6935,7 @@
         "macos"
       ],
       "last_modify": "2026-11-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/23/68/2823685a-db8f-cec9-8b18-64ed02da8583/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9c/6c/b69c6cd4-c541-15c2-d0bd-cf22429ab0d8/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "In6e3GcJ": {
       "app_name": "Infltr - Infinite Filters",
@@ -7011,11 +7011,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Copilot",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-02",
+      "last_modify": "2026-12-05",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/98/07/73980708-2a46-d54e-411f-52299b149264/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7152,7 +7152,7 @@
         "ios"
       ],
       "last_modify": "2026-08-14",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/18/16/1618162c-12eb-6d14-6bbe-5f980946722e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/46/0d/f9460d42-5ec1-0ac9-2146-803f2bab0632/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
@@ -7234,7 +7234,7 @@
         "ios"
       ],
       "last_modify": "2026-11-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/2c/71/d52c71da-feec-535e-d609-23016e1d017f/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/10/00/e51000aa-a955-35b6-2de9-8d23d9ea6cb9/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "kBS5mVao": {
       "app_name": "Reading List: Book Tracker",
@@ -7424,7 +7424,7 @@
         "ios"
       ],
       "last_modify": "2026-11-29",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/d7/16/f9d71626-4c76-1a46-3711-57213e1bd50c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/ea/75/a0ea758a-13de-9c15-f149-3220114b0325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "rEzEtRf2": {
       "app_name": "香肠派对(先行服)",
