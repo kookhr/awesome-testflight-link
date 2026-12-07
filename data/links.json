@@ -1108,12 +1108,12 @@
     },
     "kpKtyijY": {
       "app_name": "Dark Noise: Ambient Sounds",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-12-06",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/cc/bb/d5ccbb60-c80e-e44d-1e4d-17d807c618fe/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "oyTaqKjv": {
@@ -1150,7 +1150,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/9c/0f/5a9c0f5d-9673-be1b-d4ee-b17f095abd2d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/34/f2/1234f2a2-7399-1391-d8ef-4656833b71c3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "e7mCOEeg": {
       "app_name": "Deezer: Music Player, Podcast",
@@ -1280,11 +1280,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-16",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/2b/04/1c2b04c5-24b8-32bf-0401-af114b443420/GloopIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "LBZaRq4I": {
@@ -1448,7 +1448,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/2d/b7/0c2db731-e39d-a6b5-6baa-e6ec163cc39f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/79/f4/8979f4fe-de27-cbe7-b632-a9619b07ecaa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "NRswe1IZ": {
       "app_name": "F1ATV",
@@ -1475,7 +1475,7 @@
         "ios"
       ],
       "last_modify": "2026-12-03",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/ed/36/b2ed36c0-4ccb-6b23-f693-1d80f50df2ba/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/56/9d/0f569d08-336e-0c25-2cc2-9af69cecb62d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -1520,7 +1520,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/a6/e5/10a6e53c-5b68-5090-c9ab-64331afaca35/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/28/92/fd28928f-19f9-e913-94ef-ed675e423bd5/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "ynrJI46U": {
       "app_name": "Feedbin",
@@ -2015,11 +2015,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-04",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/e7/60/2be76027-1872-55f8-07b4-745e5cfd83f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "v29eXz9t": {
@@ -2774,11 +2774,11 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-04",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0d/87/2f0d8765-d114-0608-fe28-7f919caf0aad/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "k9bRluZc": {
@@ -3162,7 +3162,7 @@
         "ios"
       ],
       "last_modify": "2026-11-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/b5/f7/70b5f70d-ae09-4756-7efa-08f3b0cee3fc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/05/30/46053047-062b-ef6b-527c-c321c5d7791d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wpAW2GRx": {
       "app_name": "Mixtapes: Music Player",
@@ -4521,7 +4521,7 @@
         "ios"
       ],
       "last_modify": "2026-03-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/96/4d/03964da9-27eb-3cc5-89ee-323da2da9844/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/a0/95/26a09561-ddba-c1fe-b1f7-2f722d2ebd77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "uwrch7rF": {
       "app_name": "SALY-Machine Learning",
@@ -5317,7 +5317,7 @@
         "ios"
       ],
       "last_modify": "2026-12-04",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/4f/d8/9c4fd803-c7c7-b341-efa6-9d680e51f566/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/b2/60/95b260b8-57a9-9879-0d21-56d7e79a8bc4/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "OTGrzX7C": {
       "app_name": "TikTok Now",
@@ -6352,7 +6352,7 @@
         "ios"
       ],
       "last_modify": "2026-05-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/c6/91/30c691ed-30b7-df14-b4b1-3e92a1924dc4/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/7e/9f/387e9f45-6ebd-29ce-5f0c-8bc6484dd4a1/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wA5dBeFr": {
       "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
@@ -6392,11 +6392,11 @@
     },
     "d6MQLpKY": {
       "app_name": "希沃白板",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-09",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b0/84/0db0845d-cd51-b6b9-7de5-94c1ce724f9f/AppIcon-EN_iOS-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "mOxZm1dD": {
@@ -6557,7 +6557,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/de/0e/adde0e66-095d-f70e-5b03-d0afb5c3a3b1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/0b/fc/630bfc16-0c4d-1a05-f3c3-4c6f59b16382/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
     },
     "0x2bROvq": {
       "app_name": "石头阅读",
@@ -6606,11 +6606,11 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 好内容多品类随心看",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/7a/94/f27a94ae-0979-e8d9-531d-f5f91888d789/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "G08IwVFs": {
@@ -6764,7 +6764,7 @@
         "ios"
       ],
       "last_modify": "2026-12-04",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/6d/bb/8f6dbb79-16aa-3596-7a0f-e58a8c608c6d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/5b/87/855b878a-c61d-b384-5233-a97181fabc2d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "yi8oG8bi": {
       "app_name": "阿里云盘",
@@ -6899,7 +6899,7 @@
         "ios"
       ],
       "last_modify": "2026-12-02",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/30/a6/6f30a657-be2c-9c68-0825-fae16f14170b/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/1e/3b/e91e3be7-2480-c06c-243e-298cc96acac0/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "y4etT8Ht": {
       "app_name": "Portfolio Tracker: Finance Bay",
@@ -6944,7 +6944,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/f9/a1/7bf9a1b1-0056-3433-d73f-e1601f18fe70/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/8a/2b/b88a2b72-6011-6ab6-ba6e-d793c05367d1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -7002,20 +7002,20 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/c9/00/56c900c0-46df-b006-b662-2507a98f43c9/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Copilot",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/98/07/73980708-2a46-d54e-411f-52299b149264/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7038,11 +7038,11 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/d9/40/36d94075-0f3c-33c5-5955-c4180ba793d3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "yhIhAvjp": {
@@ -7247,11 +7247,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06",
+      "last_modify": "2026-12-07",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/d5/f1/7ad5f1d8-8946-5a23-8c35-f6a227cc05c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "p7hGbZUR": {
@@ -7261,7 +7261,7 @@
         "ios"
       ],
       "last_modify": "2026-11-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/16/1d/9b161d59-2ee2-fc7e-a8a1-03b7cbedfe64/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/02/78/9a027858-51f6-8ade-c3c1-2369e4b85351/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "1SyedSId": {
       "app_name": "Spotify: Music and Podcasts",
@@ -7325,7 +7325,7 @@
         "ios"
       ],
       "last_modify": "2026-10-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/73/bf/4b73bfd6-e078-6eff-e9ba-5bc2523eef99/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/ed/bb/78edbb69-ee14-fb3c-b1ae-9533977c0f33/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "l72L1OK3": {
       "app_name": "waipu.tv - Live TV Streaming",
@@ -7397,7 +7397,7 @@
         "ios"
       ],
       "last_modify": "2026-11-29",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c9/46/25c94613-856f-1105-53dd-043839c5cfe4/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/ab/e8/67abe8ce-b8e2-3474-3d45-14c2b6a97b16/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "9JaSzwSN": {
       "app_name": "腾讯视频HD-《此刻的生活》独播",
@@ -7419,12 +7419,12 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器-主打纯净极简浏览",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/ea/75/a0ea758a-13de-9c15-f149-3220114b0325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-07",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/52/a4/2a52a44b-0cea-c5a1-2ba1-95dfc5e3434b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "rEzEtRf2": {
       "app_name": "香肠派对(先行服)",
