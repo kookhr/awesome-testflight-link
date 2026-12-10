@@ -9,10 +9,10 @@ Collect Public Testflight app URL's (iOS/iPadOS/macOS/tvOS).
 
 | Platform | ✅ Available | ⚠️ Full | ❌ Closed | 🗑️ Removed | Total |
 | --- | --- | --- | --- | --- | --- |
-| iOS | 157 | 66 | 569 | 13 | 805 |
+| iOS | 158 | 65 | 569 | 13 | 805 |
 | iPadOS | 6 | 2 | 5 | 0 | 13 |
 | macOS | 5 | 5 | 14 | 1 | 25 |
-| tvOS | 4 | 2 | 1 | 0 | 7 |
+| tvOS | 3 | 3 | 1 | 0 | 7 |
 | **Total** | **164** | **70** | **581** | **14** | **829** |
 
 
