@@ -83,12 +83,12 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard Ad Blocker for Safari",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/31/2d/4b312d57-cef5-bca1-78c3-2550ff23a8ec/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-11",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/9a/1a/4a9a1a67-2a28-4a73-fb39-746b41fe0497/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "fZRiD1zt": {
       "app_name": "AdGuard VPN: Free Your Privacy",
@@ -1343,11 +1343,11 @@
     },
     "SmfNOeJ2": {
       "app_name": "Eastwatch - TV Show Tracker",
-      "status": "F",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-15",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/d9/ba/27d9ba6d-79e8-c3a6-3085-db7fac6cd44c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/120x120bb-80.png"
     },
     "ew2SUX7n": {
@@ -1520,7 +1520,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/51/46/e4514606-ec44-d3aa-925f-1a0e609e771a/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/6b/4c/396b4c4b-dd9b-bd8c-1990-fddb15600acc/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "ynrJI46U": {
       "app_name": "Feedbin",
@@ -1835,7 +1835,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/17/d0/5317d030-ab8a-3fe6-33f5-469804852c06/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/07/d9/2d07d915-afa3-ef87-483f-29d101a88f82/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-0-85-220.png/120x120bb-80.png"
     },
     "kzVJhIg1": {
       "app_name": "FRITZ!App Smart Home",
@@ -2508,7 +2508,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/ae/d6/38aed67a-7fc6-84e8-fa29-2ac38e08cf9c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/5a/1e/375a1e5a-a29b-c9dc-6eab-f392951727aa/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "C57z8lm0": {
       "app_name": "Jetsam",
@@ -2526,7 +2526,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/16/ec/c516ec6f-dd61-7e9e-9350-53c5eb813fe8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/46/b6/8e46b60a-9441-ac77-c7b7-79b02d7d96e0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "6JbjYbSY": {
       "app_name": "Jira Data Center",
@@ -2956,7 +2956,7 @@
         "ios"
       ],
       "last_modify": "2026-10-23",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3e/a6/603ea69e-6d4b-24f1-717b-be2bc687b897/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/9a/66/189a66a9-ce3e-2e40-308f-1962380968bb/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/120x120bb-80.png"
     },
     "7Ar9dmp4": {
       "app_name": "Matso",
@@ -3099,7 +3099,7 @@
         "ios"
       ],
       "last_modify": "2026-03-28",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/21/52/4c2152fb-2beb-335a-9e26-55a555a2de47/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/86/81/ee86815a-bc87-6e06-cc20-4f02512a4654/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "PTbaSXrf": {
       "app_name": "Microsoft Stream",
@@ -3501,7 +3501,7 @@
         "ios"
       ],
       "last_modify": "2026-05-08",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/e2/7a/ede27af8-f3b3-3282-da46-eb80a42d09d3/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/90/df/cb90df48-5126-df55-d092-7d2e5fbb2697/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ldBwapIg": {
       "app_name": "NS Travel Planner",
@@ -4243,7 +4243,7 @@
         "ios"
       ],
       "last_modify": "2026-08-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/b0/fb/d3b0fb02-8d7f-ff53-31f0-b4659862e1a8/RainViewer-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/cd/d8/0fcdd825-b86f-6ef0-1e8f-05bd0b163a68/RainViewer-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "T9AgTf4F": {
       "app_name": "RAPGOD.ai",
@@ -4421,7 +4421,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/14/75/3a1475fd-9b58-2225-1be6-b7d10b006c50/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/aa/61/e1aa6104-b9bc-0728-9e39-f1a2fa0d7733/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/120x120bb-80.png"
     },
     "ORz3QWRv": {
       "app_name": "RocketSim for Xcode Simulator",
@@ -4710,7 +4710,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/db/71/4edb71cc-ed05-9923-3260-a7bcd8cecd5b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/e8/2f/69e82f0e-8caf-db00-5018-d8f58f08d653/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "Zm4lMILC": {
       "app_name": "SIMO : MATLAB programming app",
@@ -5560,7 +5560,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/21/25/192125ba-62c4-9955-9180-cb2c9a4d988f/XarthAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/62/98/b8629829-31ce-667a-c535-317d0ff9d82c/XarthAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "3EsotSOl": {
       "app_name": "Twitter",
@@ -5704,7 +5704,7 @@
         "ios"
       ],
       "last_modify": "2026-12-05",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/93/32/1a9332cb-e3ee-2a96-e602-c19bee13e43a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/b6/ec/80b6ec37-80b1-f08a-34a4-fe0b729d837b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ofzlBtgu": {
       "app_name": "USA Jeans",
@@ -6003,15 +6003,15 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/4e/08/d34e082e-0d7c-33d4-5404-1266e60f6f9b/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/aa/89/f0aa8951-8108-103a-52f9-2d91c17a0c52/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "vkLIflUJ": {
       "app_name": "Windows App Mobile Beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/8a/23/a78a2387-99f3-bfb1-c5f2-827b1cf90a8b/AppIconBeta-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "oKib5JOq": {
@@ -6174,7 +6174,7 @@
         "ios"
       ],
       "last_modify": "2026-09-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/6b/44/396b44e8-74ac-3798-3497-ecf0722180d6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/a1/7d/42a17d2b-4003-ff85-520b-5f6edaa042a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "drGYCl49": {
       "app_name": "Yala!",
@@ -6329,12 +6329,12 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/60/28/ab6028aa-5224-2bf5-3ef6-f5c0a5f987e1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-11",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/e4/f7b2e4a0-6283-8163-09ca-7414cdcd4735/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Fwa9TCKU": {
       "app_name": "哔哩哔哩 HD",
@@ -6356,11 +6356,11 @@
     },
     "wA5dBeFr": {
       "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/a9/8b/41a98b7d-40a8-f106-ef3f-01342a9d82c1/AppIcon-0-0-1x_U007epad-0-9-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "ShoYW2yH": {
@@ -6392,12 +6392,12 @@
     },
     "d6MQLpKY": {
       "app_name": "希沃白板",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b0/84/0db0845d-cd51-b6b9-7de5-94c1ce724f9f/AppIcon-EN_iOS-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-11",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/71/64/d2716422-7199-2faf-71d6-679a6f1260d0/AppIcon-EN_iOS-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "mOxZm1dD": {
       "app_name": "开发者测试版",
@@ -6410,11 +6410,11 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/d1/30/f5d130ab-1891-f2a1-6890-c8f461289eb2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/120x120bb-80.png"
     },
     "LeuKqKYX": {
@@ -6530,7 +6530,7 @@
         "ios"
       ],
       "last_modify": "2026-04-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/ee/db/1aeedb40-f93d-f679-cd99-710e287b21ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/b7/50/16b75054-2342-3f4b-566e-86ae0c59d878/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "A0HM2av9": {
       "app_name": "百度网盘 HD",
@@ -6606,11 +6606,11 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 好内容多品类随心看",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-08",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/f1/41/93f1413e-5451-d384-340b-695b6891a062/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "G08IwVFs": {
@@ -6759,11 +6759,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼 - 上闲鱼，赚一笔 !",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/1e/6e/6f1e6e98-3fd0-9e81-9eaa-3c24b537bcf1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "yi8oG8bi": {
@@ -6867,11 +6867,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord - Talk, Play, Hang Out",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/26/41/b326412c-f896-4c87-a4ab-15bbfff98213/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Sq8bYSnJ": {
@@ -6881,7 +6881,7 @@
         "ios"
       ],
       "last_modify": "2026-12-04",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/30/58/b730581a-121b-25bd-a606-6fc63a169754/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/5b/73/b15b735e-0752-fa87-0d73-3a7d4f2d179e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "AzU6kAzX": {
       "app_name": "Egern",
@@ -6899,7 +6899,7 @@
         "ios"
       ],
       "last_modify": "2026-12-02",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/1a/45/151a4571-fccc-6342-5832-fd15d36accc6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/d3/5e/66d35e63-21e3-c6cf-26db-c3ae41b883a4/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "y4etT8Ht": {
       "app_name": "Portfolio Tracker: Finance Bay",
@@ -6930,11 +6930,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&记账软件",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-12",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9c/6c/b69c6cd4-c541-15c2-d0bd-cf22429ab0d8/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "In6e3GcJ": {
@@ -6944,7 +6944,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d8/d2/22d8d22f-3492-df58-4a24-5c5b6e0997d8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/30/3a/b2303a16-088f-55e8-6b8d-641f21dd7dee/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -6980,7 +6980,7 @@
         "ios"
       ],
       "last_modify": "2026-07-06",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/c8/b7/a5c8b7b6-ef21-9131-2f35-fdf5bf61bd95/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/56/a5/8156a5e3-6376-6613-4a1a-00fd5693f734/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/120x120bb-80.png"
     },
     "JkU2rh21": {
       "app_name": "Microsoft Edge",
@@ -7002,12 +7002,12 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-07",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/c9/00/56c900c0-46df-b006-b662-2507a98f43c9/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-11",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/33/b7/3c33b760-4e25-0ab4-891c-8d656887d5c9/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Copilot",
@@ -7034,7 +7034,7 @@
         "ios"
       ],
       "last_modify": "2026-11-25",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/ff/61/bbff61fb-09a4-cffd-4c3e-8a781b153803/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/95/2a/8c952abb-060d-7ed7-8a14-5e1a62b4d7de/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/120x120bb-80.png"
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
@@ -7152,7 +7152,7 @@
         "ios"
       ],
       "last_modify": "2026-08-14",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/d0/c4/15d0c426-6927-de39-c1a7-988d28fa3aa3/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/0a/9e/b60a9e20-746d-8aae-0a3f-3e01d1e8044e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
@@ -7225,7 +7225,7 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/b1/47/c1b14734-7abc-3652-9f0a-4e6f2c12ce4d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/11/32/931132f1-a54d-a857-2f60-f86d1a85c702/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
@@ -7261,7 +7261,7 @@
         "ios"
       ],
       "last_modify": "2026-11-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c2/cf/85c2cf8f-f3d9-592c-4c0a-24d9102c1297/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/15/46/ad1546f6-16e7-7d5e-6d51-14317dea7486/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "1SyedSId": {
       "app_name": "Spotify: Music and Podcasts",
@@ -7270,7 +7270,7 @@
         "ios"
       ],
       "last_modify": "2026-11-27",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/61/4c/8b614cd8-ee90-7945-7afc-d917ff832974/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/96/2c/ae962c4d-47b2-0d21-41f0-73a9502a51fd/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "7lt2tesn": {
       "app_name": "Spotify: Music and Podcasts",
@@ -7356,11 +7356,11 @@
     },
     "K4pM1kHu": {
       "app_name": "哔哩哔哩-弹幕番剧直播高清视频",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-01",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/cb/7a/32cb7a0f-1bba-338d-039d-35cac5c77341/AppIcon-testflight-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "5MWjLpYl": {
@@ -7401,11 +7401,11 @@
     },
     "9JaSzwSN": {
       "app_name": "腾讯视频HD-《此刻的生活》独播",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
+      "last_modify": "2026-12-11",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/2e/bf/922ebf07-2701-f837-41b3-2fda528cd75a/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wUz8czx3": {
@@ -7415,7 +7415,7 @@
         "ios"
       ],
       "last_modify": "2026-12-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/de/82/fdde823d-c1a2-3bce-8cdf-d691b796d85b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/51/99/3251998c-74a4-ef86-3cea-81339dfc725d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/120x120bb-80.png"
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器-主打纯净极简浏览",
