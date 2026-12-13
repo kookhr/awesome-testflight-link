@@ -83,11 +83,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard Ad Blocker for Safari",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-11",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/9a/1a/4a9a1a67-2a28-4a73-fb39-746b41fe0497/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "fZRiD1zt": {
@@ -230,7 +230,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/f4/cd/b7f4cd49-29d3-ebf1-ffc7-748a1088bc89/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/d2/84/b8d28468-0f0f-6482-41b4-fc07c10ae9d3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "UuNbE9lN": {
       "app_name": "Amazon Flex",
@@ -733,7 +733,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ec/6f/d3ec6f7e-8df4-b231-03db-879214bcc3a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/d5/0b/94d50b63-56e0-21ba-abee-30563ec83d1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "6KLsLMFG": {
       "app_name": "Champion of the Fields",
@@ -1108,12 +1108,12 @@
     },
     "kpKtyijY": {
       "app_name": "Dark Noise: Ambient Sounds",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos",
         "ios"
       ],
-      "last_modify": "2026-12-08",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/cc/bb/d5ccbb60-c80e-e44d-1e4d-17d807c618fe/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "oyTaqKjv": {
@@ -1280,11 +1280,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/2b/04/1c2b04c5-24b8-32bf-0401-af114b443420/GloopIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "LBZaRq4I": {
@@ -1470,12 +1470,12 @@
     },
     "njVWbUm0": {
       "app_name": "Messenger",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/6e/cd/cb6ecdd8-37c7-f6b9-e1a2-4a15197046a7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-13",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/87/84/6c878402-e655-a311-a441-5e379e83a583/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -2164,7 +2164,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/9a/f3/149af3c0-abcb-27a9-a779-391664e1dc6d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/81/fc/9a81fcd5-f387-514d-3105-a3ef9f8401b0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "svD0JS3Z": {
       "app_name": "HealthFace",
@@ -2690,7 +2690,7 @@
         "ios"
       ],
       "last_modify": "2026-04-15",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/11/4d/7c114d7c-b373-5be9-4a95-0a62d7fd0457/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/87/56/d18756f8-5a98-24ad-5379-3ec02c5fc21b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/120x120bb-80.png"
     },
     "IdFRwmNy": {
       "app_name": "Kitsunebi - Proxy Utility",
@@ -3001,7 +3001,7 @@
         "ios"
       ],
       "last_modify": "2026-06-05",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/8b/3e/1c8b3e09-3543-9bdd-fc97-b595b71a5674/Zenitzer_AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/ec/cf/68eccf50-5071-a4d0-016f-8fc0961cc8f2/Zenitzer_AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "4x1P5Tnx": {
       "app_name": "MEGA: Encrypted Cloud Storage",
@@ -3162,7 +3162,7 @@
         "ios"
       ],
       "last_modify": "2026-11-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/01/a8/3b01a825-1375-2868-05aa-43bc146f037c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/ae/f2/2daef2d5-10d7-cb08-51fa-e069e060e39e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wpAW2GRx": {
       "app_name": "Mixtapes: Music Player",
@@ -3501,7 +3501,7 @@
         "ios"
       ],
       "last_modify": "2026-05-08",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/90/df/cb90df48-5126-df55-d092-7d2e5fbb2697/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/c9/fc/96c9fcea-7ebf-53de-8ba9-04d83cde5f8f/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ldBwapIg": {
       "app_name": "NS Travel Planner",
@@ -4566,7 +4566,7 @@
         "macos"
       ],
       "last_modify": "2026-08-19",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/ef/49/69ef49ad-1410-e13a-42c5-4d78280eb9a0/AppIcon-0-0-85-220-0-3-0-2x.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/5c/68/875c682f-eabc-25db-2efd-9654086ae5a8/AppIcon-0-0-85-220-0-3-0-2x.png/120x120bb-80.png"
     },
     "Nf1dKOBG": {
       "app_name": "Screen Mirroring - 1001 TVs",
@@ -5735,11 +5735,11 @@
     },
     "Cg7UTrme": {
       "app_name": "UTM Virtual Machines",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-12-09",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/21/22/7d2122b9-6a09-b028-f8b8-4b42e7c21bae/AppIcon-0-0-85-220-0-0-5-0-2x.png/120x120bb-80.png"
     },
     "cvx4MQuh": {
@@ -6329,11 +6329,11 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/e4/f7b2e4a0-6283-8163-09ca-7414cdcd4735/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Fwa9TCKU": {
@@ -6854,7 +6854,7 @@
         "macos"
       ],
       "last_modify": "2026-11-29",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/91/04/53910405-af18-4e55-c143-8b2deff7502d/Caffeine-0-0-85-220-0-0-6-0-2x.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/e8/8b/5ae88bfa-6de8-ed11-a9e7-752cdf94f980/Caffeine-0-0-85-220-0-0-6-0-2x.png/120x120bb-80.png"
     },
     "CLwjLxWl": {
       "app_name": "Damus",
@@ -6867,11 +6867,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord - Talk, Play, Hang Out",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/a0/e3/9ba0e342-8f2e-9ccd-2d5f-c143d4a40df5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Sq8bYSnJ": {
@@ -6881,7 +6881,7 @@
         "ios"
       ],
       "last_modify": "2026-12-04",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/54/70/46547022-e926-4d02-6190-f57bdbc1946c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/8a/f2/478af2bd-00fb-b1fc-5470-14a0c750aaec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "AzU6kAzX": {
       "app_name": "Egern",
@@ -6944,7 +6944,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/8a/e4/9f8ae4e0-27f0-16c8-f2c5-b657454a09ee/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/d9/c2/71d9c2a5-b081-7a2b-3cf3-06edf939d0c3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -7029,11 +7029,11 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/fe/56/8efe56c5-6561-4629-ec15-abd680266e70/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/120x120bb-80.png"
     },
     "a9Ef0N3g": {
@@ -7152,7 +7152,7 @@
         "ios"
       ],
       "last_modify": "2026-08-14",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ab/a4/f1aba4a0-5cf7-50b3-ab34-e0c8aa2dab5c/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/a5/0d/9fa50d6f-95c5-8ffb-0215-2ee0970b3060/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
@@ -7334,7 +7334,7 @@
         "ios"
       ],
       "last_modify": "2026-11-27",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/bf/16/00bf161a-93b7-0ecd-e6f9-83f9383959c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/48/1e/4c481ea1-a077-7e2f-ca21-9943dc5108cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "oscYikr0": {
       "app_name": "WhatsApp Business",
@@ -7374,11 +7374,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/64/18/e764189b-e36b-b5b2-073f-0a73ea8cf373/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "GgBqXAqm": {
