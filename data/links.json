@@ -169,7 +169,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/e7/db/35e7db51-f3ab-c1d8-0974-2e12688bbb6b/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/4c/3d/9a4c3daa-a0ad-6686-0ce8-fcfcbbd56830/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "E7U0UsBs": {
       "app_name": "AirPlay 便捷切换工具",
@@ -195,7 +195,7 @@
         "ios"
       ],
       "last_modify": "2026-10-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/6b/94/a56b9438-b448-849a-42a8-f5ff0ef339f2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/10/63/de1063a1-e120-aeda-ba4b-678c22a16ad9/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "4Jc5hX2s": {
       "app_name": "all 4 hue (for Philips Hue)",
@@ -1108,7 +1108,7 @@
     },
     "kpKtyijY": {
       "app_name": "Dark Noise: Ambient Sounds",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos",
         "ios"
@@ -2779,7 +2779,7 @@
         "ios"
       ],
       "last_modify": "2026-12-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/d1/53/37d153e9-661f-58eb-c488-e37ebd9bf4e3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/d5/1b/69d51bd8-c07c-f056-3ce9-2f15e1c6a889/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "k9bRluZc": {
       "app_name": "Letter Letter",
@@ -4340,7 +4340,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/3b/f0/703bf064-b824-f17e-e45d-1cb983504d28/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6a/52/db6a52e8-fedc-c153-a703-b2cee928e60d/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "yQNmMRwB": {
       "app_name": "Ride Wait Times",
@@ -5735,7 +5735,7 @@
     },
     "Cg7UTrme": {
       "app_name": "UTM Virtual Machines",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "macos"
       ],
@@ -5799,12 +5799,12 @@
     },
     "q6gm0qgr": {
       "app_name": "VLC media player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-12",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/d3/0d/f7d30d6b-61d9-408c-6393-7e9bc49c58dc/VLC26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "J3GUr5tM": {
@@ -5952,11 +5952,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl.",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-09",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/13/23/a213238f-f547-972a-c729-5b332ae1feff/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "jtBRluFe": {
@@ -6007,11 +6007,11 @@
     },
     "vkLIflUJ": {
       "app_name": "Windows App Mobile Beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-11",
+      "last_modify": "2026-12-13",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/ed/3d/79ed3d22-6d75-bbda-2b19-4d4909616153/AppIconBeta-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "oKib5JOq": {
@@ -6329,7 +6329,7 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
@@ -6872,7 +6872,7 @@
         "ios"
       ],
       "last_modify": "2026-12-13",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/a0/e3/9ba0e342-8f2e-9ccd-2d5f-c143d4a40df5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/ee/fc/3eeefc35-6668-d297-501e-cf03347d620b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Sq8bYSnJ": {
       "app_name": "Duolingo: Learn Languages",
@@ -6899,7 +6899,7 @@
         "ios"
       ],
       "last_modify": "2026-12-02",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/a6/a1/eda6a1d3-68fe-2730-d099-da8c4c097e06/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/75/38/4775383a-fc62-9c64-2229-05b305856016/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "y4etT8Ht": {
       "app_name": "Portfolio Tracker: Finance Bay",
@@ -6989,7 +6989,7 @@
         "ios"
       ],
       "last_modify": "2026-11-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/1a/21/681a21ce-29ac-bd1a-db9f-f4db7caa06f8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/b1/4c/dcb14c9c-80fa-db26-b541-a270db725939/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
@@ -7029,7 +7029,7 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7152,7 +7152,7 @@
         "ios"
       ],
       "last_modify": "2026-08-14",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/a5/0d/9fa50d6f-95c5-8ffb-0215-2ee0970b3060/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/99/2e/58992e4f-fd14-6a25-7b23-915cbad05efc/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "iPWLRpZu": {
       "app_name": "Onion Browser",
