@@ -4,16 +4,16 @@
 
 Collect Public Testflight app URL's (iOS/iPadOS/macOS/tvOS).
 
-## 📈 Overview (829 apps total, 161 currently accepting testers)
+## 📈 Overview (829 apps total, 165 currently accepting testers)
 
 
 | Platform | ✅ Available | ⚠️ Full | ❌ Closed | 🗑️ Removed | Total |
 | --- | --- | --- | --- | --- | --- |
-| iOS | 155 | 68 | 569 | 13 | 805 |
+| iOS | 159 | 64 | 568 | 14 | 805 |
 | iPadOS | 7 | 1 | 5 | 0 | 13 |
 | macOS | 6 | 4 | 14 | 1 | 25 |
 | tvOS | 3 | 3 | 1 | 0 | 7 |
-| **Total** | **161** | **73** | **581** | **14** | **829** |
+| **Total** | **165** | **69** | **580** | **15** | **829** |
 
 
 ## 📊 Status Legend
