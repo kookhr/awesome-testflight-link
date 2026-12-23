@@ -169,7 +169,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/96/56/5e9656c5-a505-4b20-ebdd-35686fd40f8a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/e5/4f/72e54f3e-7105-87a4-152c-4e99c2bc2cc8/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "E7U0UsBs": {
       "app_name": "AirPlay 便捷切换工具",
@@ -195,7 +195,7 @@
         "ios"
       ],
       "last_modify": "2026-10-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/cb/8b/c1cb8b18-fa12-c8b8-c4a2-f99e192b86da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/30/2d/0c302d16-8313-651c-33b6-5a00efd65a65/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "4Jc5hX2s": {
       "app_name": "all 4 hue (for Philips Hue)",
@@ -230,7 +230,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/21/6e/00216eaf-4d1e-00c4-b844-11b09e55dba5/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/84/53/a3845371-e831-5219-08c5-c1dfc53a3691/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/120x120bb-80.png"
     },
     "UuNbE9lN": {
       "app_name": "Amazon Flex",
@@ -675,11 +675,11 @@
     },
     "H82FVVt6": {
       "app_name": "CardioBot: Heart Rate Monitor",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-22",
+      "last_modify": "2026-12-23",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/34/98/d734981a-6621-3eaa-bc0c-781cf77d9aa5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "iuqvxbc1": {
@@ -1159,7 +1159,7 @@
         "ios"
       ],
       "last_modify": "2026-12-21",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/c5/f2/7cc5f264-0879-e82d-6539-80c70327c2ca/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/90/ef/5d90eff7-f8c8-d39e-bf64-bb699140d937/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/120x120bb-80.png"
     },
     "m70iDDkZ": {
       "app_name": "Depther-Filters and Bokeh",
@@ -1361,11 +1361,11 @@
     },
     "lCeTuDKM": {
       "app_name": "Element Classic",
-      "status": "Y",
+      "status": "N",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-25",
+      "last_modify": "2026-12-23",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/82/0e/bb820e81-e613-e8f2-988c-16f6fa0653e8/AppIcon-0-0-1x_U007emarketing-0-8-0-P3-85-220.png/120x120bb-80.png"
     },
     "uZbeZCOi": {
@@ -2016,7 +2016,7 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -2302,7 +2302,7 @@
         "macos"
       ],
       "last_modify": "2026-11-27",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/db/b2/b4dbb2ff-f906-80e8-5f75-2ed011962b07/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/18/73/bc18733d-3ae4-7b8d-2702-e09b172f16a8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/120x120bb-80.png"
     },
     "XCUga7ko": {
       "app_name": "Home Assistant Companion",
@@ -2775,12 +2775,12 @@
     },
     "bExxpaX1": {
       "app_name": "Lenna - Video Library Player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
       "last_modify": "2026-12-23",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/67/e9/6767e9b3-12ce-209f-0a86-1c9f9d25250c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/9f/03/df9f0364-100b-eb34-775b-7fec5607bb90/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "k9bRluZc": {
       "app_name": "Letter Letter",
@@ -3502,7 +3502,7 @@
         "ios"
       ],
       "last_modify": "2026-05-08",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/7c/81/c17c8101-6b44-3c42-fe64-7e7f92edf486/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/73/6d/28736d8d-63c8-9e1c-912a-b0e0ffa593d1/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ldBwapIg": {
       "app_name": "NS Travel Planner",
@@ -4038,7 +4038,7 @@
         "ios"
       ],
       "last_modify": "2026-10-16",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/7f/74/ca7f7423-6675-f245-9b82-476346f34ee7/PoAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/a9/68/18a96875-14cf-1a87-18fb-0902ce58f41c/PoAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "hKI4xKRj": {
       "app_name": "Power 9 – Magic: The Gathering",
@@ -4190,7 +4190,7 @@
         "ios"
       ],
       "last_modify": "2026-12-18",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/02/cd/6d02cdc7-8f7f-833b-f9e8-dddf00d59a05/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/ed/3a/77ed3a3b-00b0-fb1b-22e9-c80a6110b856/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "P5UOcDLa": {
       "app_name": "QR File Transfer",
@@ -4422,7 +4422,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/45/08/a7450841-c31d-f479-0ba5-a74e78b5126c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/a9/71/14a9712b-e183-5556-9ef1-b4235c89d5aa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "ORz3QWRv": {
       "app_name": "RocketSim for Xcode Simulator",
@@ -4467,7 +4467,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/08/8c/c9088c5e-54d3-fb5a-4a23-f038da5c6510/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/1d/99/1a1d9931-8aaf-c701-4820-a019feec1a5a/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/120x120bb-80.png"
     },
     "6sQnjseB": {
       "app_name": "S-AR",
@@ -6022,7 +6022,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/bf/de/93bfde37-6f9b-5a38-753d-7f4bbac9b805/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/17/62/e3176286-9680-fae4-dd2c-e96bfbe750d3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/120x120bb-80.png"
     },
     "YkdEItQi": {
       "app_name": "Wipr 2",
@@ -6416,7 +6416,7 @@
         "ios"
       ],
       "last_modify": "2026-12-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/f1/9d/cdf19d35-0dda-f80c-1565-ecc45d0eacbd/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/3c/e1/a53ce146-7160-888f-babf-d761f3082cea/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/120x120bb-80.png"
     },
     "LeuKqKYX": {
       "app_name": "捷径社区",
@@ -6558,7 +6558,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/04/cd/3204cd1a-31db-7d58-fc1f-71274549db2b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/99/6c/3f996c15-1b0d-50cf-b579-a0408f8b2cfe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
     },
     "0x2bROvq": {
       "app_name": "石头阅读",
@@ -6612,7 +6612,7 @@
         "ios"
       ],
       "last_modify": "2026-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/aa/e0/ecaae0c6-2b85-d566-5c41-871c6b2d4fe4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/b0/88/52b08832-b60d-8c62-2cc2-210d213c22eb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "G08IwVFs": {
       "app_name": "网易云音乐 HD",
@@ -6648,7 +6648,7 @@
         "ios"
       ],
       "last_modify": "2026-01-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/c2/cc/67c2cc08-f19a-226a-2d8b-c02e330490f9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/e0/27/b7e027ec-dc4c-4e33-b024-6664531b5349/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "P7p592l7": {
       "app_name": "讯飞输入法",
@@ -6675,7 +6675,7 @@
         "ios"
       ],
       "last_modify": "2026-04-09",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/94/2d/7a942dec-5a7a-6eda-ee95-936b762612a6/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/57/35/75573558-0dec-9ba9-1d4a-1eb8f93c5b91/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "w5En3SPV": {
       "app_name": "豆瓣",
@@ -6746,7 +6746,7 @@
         "ios"
       ],
       "last_modify": "2026-08-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/81/b0/e181b030-71c4-0035-a3db-a864b9acd551/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/12/9b/d1129b2c-0356-1577-b291-bfa666c06020/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账 - 自动记账、预算规划、资产管理",
@@ -6765,7 +6765,7 @@
         "ios"
       ],
       "last_modify": "2026-12-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/5e/98/295e98eb-96ac-e82a-a16b-8a1969a38c49/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/18/37/3d1837da-eac9-68cf-eb15-67f976ed8738/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "yi8oG8bi": {
       "app_name": "阿里云盘",
@@ -6796,11 +6796,11 @@
     },
     "fzDLkIVK": {
       "app_name": "1Password: Password Manager",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-24",
+      "last_modify": "2026-12-23",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/56/4c/67564cbd-4ff7-3d36-10da-fcf1f032eba8/AppIcon-0-0-1x_U007epad-0-8-0-P3-85-220.png/120x120bb-80.png"
     },
     "2oZuwSHJ": {
@@ -6945,7 +6945,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/1d/8d/3b1d8dec-54fc-d243-d9cb-a612c87ca6d0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/ad/8a/15ad8a52-1172-40a0-9661-f325831ae637/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -6990,7 +6990,7 @@
         "ios"
       ],
       "last_modify": "2026-11-10",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/8b/14/dd8b140a-86b0-2e8b-9aaa-7fa35a032323/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/fd/f9/06fdf984-87d2-68ce-a320-268d3a90e63f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
@@ -7193,11 +7193,11 @@
     },
     "MY6JTzix": {
       "app_name": "Plex: Find Movies and TV Shows",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16",
+      "last_modify": "2026-12-23",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/3b/0a/9b3b0a73-07ed-ebbf-2c88-9fa0a4c93d84/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "4qfWwXvP": {
@@ -7226,7 +7226,7 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/dc/8f/1ddc8f01-b606-b2f1-6671-66a12b8e7d32/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/60/67/54606722-d154-cb85-b2d0-7475b62342e8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
@@ -7312,11 +7312,11 @@
     },
     "eP0BTwVi": {
       "app_name": "Television Time",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20",
+      "last_modify": "2026-12-23",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/9a/ae/9b9aae83-d909-6432-7c10-b284b6ec3a55/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "pLmKZJKw": {
@@ -7443,7 +7443,7 @@
         "ios"
       ],
       "last_modify": "2026-12-19",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/9f/96/719f96d8-0fbd-2ee1-3584-c4819ed37297/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/6b/15/246b159b-f9ee-2d13-98c3-277ea58a91e7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     }
   }
 }
