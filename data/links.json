@@ -83,11 +83,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard Ad Blocker for Safari",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-13",
+      "last_modify": "2026-12-24",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/9a/1a/4a9a1a67-2a28-4a73-fb39-746b41fe0497/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "fZRiD1zt": {
@@ -1154,7 +1154,7 @@
     },
     "e7mCOEeg": {
       "app_name": "Deezer: Music Player, Podcast",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -2214,12 +2214,12 @@
     },
     "ixTrfIgF": {
       "app_name": "HexT - Fun Puzzle Game",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/fe/8e/6afe8e0c-03cb-cc97-3f13-51cda5bd2b9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-24",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/4c/42/bf4c4278-ca34-2bcd-2492-82e99a7bf829/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "igNR5W26": {
       "app_name": "HeyShare: Send files to anyone",
@@ -2780,7 +2780,7 @@
         "ios"
       ],
       "last_modify": "2026-12-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/f1/85/eef1855d-15e9-28ba-ebbd-2b04d981d243/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/74/71/e87471f9-ba14-5849-f2b6-fb09247a7a4f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "k9bRluZc": {
       "app_name": "Letter Letter",
@@ -3502,7 +3502,7 @@
         "ios"
       ],
       "last_modify": "2026-05-08",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/73/6d/28736d8d-63c8-9e1c-912a-b0e0ffa593d1/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/46/16/42461666-4db8-7067-3f5f-c7ee0635a17e/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ldBwapIg": {
       "app_name": "NS Travel Planner",
@@ -4082,7 +4082,7 @@
         "ios"
       ],
       "last_modify": "2026-07-07",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/c7/9a/c9c79a95-f475-dbee-7cbb-a6e143b9046f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/27/f8/3927f818-7bc1-947b-e7a4-03cd489218a6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "GiTMzX3I": {
       "app_name": "Proton Pass - Password Manager",
@@ -4800,7 +4800,7 @@
         "ios"
       ],
       "last_modify": "2026-04-17",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/87/f6/8887f687-4825-888f-e3ce-a2329b3e4e25/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/65/96/216596f2-ce34-0661-7746-7df1cf57bdd9/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "8RcEFqFF": {
       "app_name": "Sleep Cycle - Tracker & Sounds",
@@ -4809,7 +4809,7 @@
         "ios"
       ],
       "last_modify": "2026-04-17",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/57/ce/8f57cebf-bede-4438-2c88-a5007a10408e/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/65/96/216596f2-ce34-0661-7746-7df1cf57bdd9/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "M7ChDyZx": {
       "app_name": "Slide for Reddit",
@@ -5246,7 +5246,7 @@
         "ios"
       ],
       "last_modify": "2026-09-16",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/d2/09/20d209db-18d9-c637-1a37-409ce2fd3615/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/e2/6e/69e26e5f-24b3-54df-bbd0-1798d323cc99/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "yo6Od7Pt": {
       "app_name": "Textulator iMessage",
@@ -5318,7 +5318,7 @@
         "ios"
       ],
       "last_modify": "2026-12-21",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/24/3b/65243b14-ce99-248b-7a41-59019155a5b2/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/49/a2/9c49a229-7582-edfa-6dbe-7d8008e4eaa5/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "OTGrzX7C": {
       "app_name": "TikTok Now",
@@ -6330,7 +6330,7 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -6607,7 +6607,7 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 好内容多品类随心看",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
@@ -6737,7 +6737,7 @@
         "ios"
       ],
       "last_modify": "2026-12-09",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/61/fd/d661fd59-e85c-0aa5-a9fc-3d9d7b008248/AppIconGlass-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a0/9b/4aa09bb0-cbd7-21e5-0523-970b6593e874/AppIconGlass-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "6cnKUyZ8": {
       "app_name": "酷狗音乐 - 就是歌多",
@@ -6796,11 +6796,11 @@
     },
     "fzDLkIVK": {
       "app_name": "1Password: Password Manager",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-23",
+      "last_modify": "2026-12-24",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/56/4c/67564cbd-4ff7-3d36-10da-fcf1f032eba8/AppIcon-0-0-1x_U007epad-0-8-0-P3-85-220.png/120x120bb-80.png"
     },
     "2oZuwSHJ": {
@@ -6913,11 +6913,11 @@
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App Wi-Fi",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20",
+      "last_modify": "2026-12-24",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/12/c6/ba12c645-4904-99d2-1656-fe61196ab37d/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-0-85-220.png/120x120bb-80.png"
     },
     "LPQmtkUs": {
@@ -7003,20 +7003,20 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop",
-      "status": "Y",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-12-23",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/b2/99/29b299ef-f566-73e5-72c3-40ead19977b3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
-    },
-    "eHAKJBtM": {
-      "app_name": "Microsoft Copilot",
       "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-23",
+      "last_modify": "2026-12-24",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/b2/99/29b299ef-f566-73e5-72c3-40ead19977b3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+    },
+    "eHAKJBtM": {
+      "app_name": "Microsoft Copilot",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-24",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7c/dd/537cddce-669d-2545-60e0-07956cf334bc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7039,7 +7039,7 @@
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7148,7 +7148,7 @@
     },
     "YSo8aVCS": {
       "app_name": "Notion: Notes, Tasks, AI",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7216,7 +7216,7 @@
         "ios"
       ],
       "last_modify": "2026-11-18",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1a/9f/591a9fff-9377-7569-0fcf-9842ebc5187c/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/36/1b/2d361bb2-6bc7-8f0d-767e-3e139b509820/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "VCIvwk2g": {
       "app_name": "Quantumult X",
@@ -7226,15 +7226,15 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/d8/f8/72d8f8e4-8175-9f99-bfbb-62db4480b015/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/ec/41/c9ec41b2-5490-2701-e4fe-7f65c853dece/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-20",
+      "last_modify": "2026-12-24",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/08/cd/0e08cd52-5e30-a0b3-eaa0-fd0d89020d32/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "kBS5mVao": {
@@ -7312,7 +7312,7 @@
     },
     "eP0BTwVi": {
       "app_name": "Television Time",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
@@ -7321,12 +7321,12 @@
     },
     "pLmKZJKw": {
       "app_name": "TikTok - Videos, Shop & LIVE",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
       "last_modify": "2026-12-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/e6/de/3be6de1d-32cc-aedc-9a88-c8feb885e6b8/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/20/2d/78202d7a-125e-824f-625f-162bf1367369/AppIcon_TestFlight-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "l72L1OK3": {
       "app_name": "waipu.tv - Live TV Streaming",
@@ -7380,7 +7380,7 @@
         "ios"
       ],
       "last_modify": "2026-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/45/4f/66454f85-435b-7147-3327-008f183e1fc2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/c1/70/5cc17065-0304-5a07-a0df-7fd065211111/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "GgBqXAqm": {
       "app_name": "百度贴吧-聊兴趣，上贴吧",
@@ -7402,12 +7402,12 @@
     },
     "9JaSzwSN": {
       "app_name": "腾讯视频HD-《喜人奇妙夜3》独播",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/1a/1c/7d1a1c58-e66f-c870-a41f-6d9941b7cf4f/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-24",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/ba/30/39ba3002-5e18-f3b6-ca25-4a2731d6e89c/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wUz8czx3": {
       "app_name": "豆包输入法 - 豆包同款语音输入",
@@ -7434,7 +7434,7 @@
         "ios"
       ],
       "last_modify": "2026-09-07",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/a5/f2/4ba5f275-d3ae-e09c-ae1e-c9f3ebb5ab56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/0f/72/0d0f7290-2d58-17c9-400c-ace257537fa2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
