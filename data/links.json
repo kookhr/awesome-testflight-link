@@ -791,11 +791,11 @@
     },
     "E7AnyPlA": {
       "app_name": "Cheatsheet: Sticky Note Widget",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/df/a8/57dfa815-afe2-c252-7736-2ca4de2e6421/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "K120Muoy": {
@@ -1520,7 +1520,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/e6/23/98e623dc-8c44-3814-6f81-0f6388532c29/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/e3/18/87e3189a-2d41-88af-8190-1062f4464a1f/fedicat-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "ynrJI46U": {
       "app_name": "Feedbin",
@@ -2780,7 +2780,7 @@
         "ios"
       ],
       "last_modify": "2026-12-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/74/71/e87471f9-ba14-5849-f2b6-fb09247a7a4f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/3d/c1/f93dc12a-d416-4785-5f21-05fcc27853c0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "k9bRluZc": {
       "app_name": "Letter Letter",
@@ -3014,13 +3014,13 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/75/b2/5475b25a-1fd8-2c9d-9236-4d53fe35825a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
     },
     "Tqr03a4h": {
-      "app_name": "MenubarX",
-      "status": "N",
+      "app_name": "MenubarX - Floating Browser",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-10-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/21/7e/55217e16-04a9-a3f7-ff5c-7c106b10d02b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-25",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/b7/a1/f8b7a129-c9ca-3ab3-6c46-e1ed56bb29d7/AppIcon-0-0-85-220-0-0-5-0-2x-0-0-0.png/120x120bb-80.png"
     },
     "nnDAn7ZH": {
       "app_name": "Meow (Clash)",
@@ -5633,7 +5633,7 @@
         "ios"
       ],
       "last_modify": "2026-04-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/1e/dc/0f1edcbb-214e-0746-c2b3-389646c8308e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/50/d9/9950d982-90b2-bdfb-9358-b2e766d6df7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "EkFJsGvX": {
       "app_name": "UniFi Protect",
@@ -6416,7 +6416,7 @@
         "ios"
       ],
       "last_modify": "2026-12-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/3c/e1/a53ce146-7160-888f-babf-d761f3082cea/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/c0/09/4fc0096b-a66c-d930-1b87-71534b364ba5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/120x120bb-80.png"
     },
     "LeuKqKYX": {
       "app_name": "捷径社区",
@@ -6607,12 +6607,12 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 好内容多品类随心看",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/b0/88/52b08832-b60d-8c62-2cc2-210d213c22eb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-25",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/35/bf/a635bfbd-ff95-4f28-317d-d33e1840bfaf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "G08IwVFs": {
       "app_name": "网易云音乐 HD",
@@ -6684,7 +6684,7 @@
         "ios"
       ],
       "last_modify": "2026-09-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/e7/e7/49e7e7c1-280d-e46d-8856-94fb20ff4243/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/91/db/0e91db4d-9d34-781d-ca58-17ad26d02ce5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
     },
     "Bh2Bo9ab": {
       "app_name": "豆瓣阅读",
@@ -6913,11 +6913,11 @@
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App Wi-Fi",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/12/c6/ba12c645-4904-99d2-1656-fe61196ab37d/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-0-85-220.png/120x120bb-80.png"
     },
     "LPQmtkUs": {
@@ -6931,11 +6931,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&记账软件",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-12-22",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/9c/9e529cd0-897d-f976-d7e7-66dc47062203/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "In6e3GcJ": {
@@ -6994,11 +6994,11 @@
     },
     "3lIiz1eZ": {
       "app_name": "Microsoft Excel",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-29",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/6c/31/9c6c31a3-11da-2e9b-90d9-b0dd849d3312/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "KNyadcIZ": {
@@ -7012,11 +7012,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Copilot",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7c/dd/537cddce-669d-2545-60e0-07956cf334bc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7226,15 +7226,15 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/ec/41/c9ec41b2-5490-2701-e4fe-7f65c853dece/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/24/07/6f24070b-7dbe-528a-42fc-0b9f0633d135/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/08/cd/0e08cd52-5e30-a0b3-eaa0-fd0d89020d32/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "kBS5mVao": {
@@ -7248,11 +7248,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-15",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/7a/32/837a32df-f233-7d2c-ec14-aba72bb42b9b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "p7hGbZUR": {
@@ -7271,7 +7271,7 @@
         "ios"
       ],
       "last_modify": "2026-12-15",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cc/ba/a5ccba26-f7de-449c-38e3-c94a8b345351/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/11/8d/16118d28-380a-6e25-6057-7b3e03aa21ff/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "7lt2tesn": {
       "app_name": "Spotify: Music and Podcasts",
@@ -7281,7 +7281,7 @@
         "tvos"
       ],
       "last_modify": "2026-12-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/54/92/f654929f-8d08-4f8d-2be2-9f09aa8c7f1f/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/08/1b/a5081b4f-2235-068a-24e8-457b2ef3f925/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "8BOPXsGz": {
       "app_name": "Steam Mobile",
@@ -7312,11 +7312,11 @@
     },
     "eP0BTwVi": {
       "app_name": "Television Time",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/9a/ae/9b9aae83-d909-6432-7c10-b284b6ec3a55/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "pLmKZJKw": {
@@ -7402,11 +7402,11 @@
     },
     "9JaSzwSN": {
       "app_name": "腾讯视频HD-《喜人奇妙夜3》独播",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24",
+      "last_modify": "2026-12-25",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/ba/30/39ba3002-5e18-f3b6-ca25-4a2731d6e89c/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wUz8czx3": {
