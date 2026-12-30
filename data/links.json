@@ -1857,12 +1857,12 @@
     },
     "bZIZeB4N": {
       "app_name": "Fugl",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/64/c5/4264c588-ec04-1015-37e4-73c188eda565/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2026-12-30",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/34/96/13349646-e2de-c3a7-dc39-0ddeeab79604/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "HktpUEoB": {
       "app_name": "FullPlayer",
@@ -2238,7 +2238,7 @@
         "ipados"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/e1/c7/3de1c737-3db5-e2df-764c-ea60eab80bef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/ba/1b/3fba1ba7-02c9-288c-1f7b-17e8e42fa1cc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "Abrd4mE4": {
       "app_name": "Highlights - Export PDF Notes",
@@ -2802,7 +2802,7 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Family Safety & GPS",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -3502,7 +3502,7 @@
         "ios"
       ],
       "last_modify": "2026-05-08",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/7e/ed/3c7eeded-bcd3-cfe2-8c0b-3e867d4ac0b9/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/40/af/8a40af15-d3d1-22f0-310e-37415e1ee4ba/AppIconProd-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "ldBwapIg": {
       "app_name": "NS Travel Planner",
@@ -3877,7 +3877,7 @@
         "ipados"
       ],
       "last_modify": "2026-11-09",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/d0/64/11d064d0-f186-c57b-2ea3-cf6ed838a889/RoyalBlue-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/05/a7/ee05a75b-7b68-ef28-a9e2-46014d5b1ce0/RoyalBlue-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "UE75wprO": {
       "app_name": "PDF Expert: PDF Editor",
@@ -5408,7 +5408,7 @@
         "ios"
       ],
       "last_modify": "2026-02-02",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/46/90/714690bb-e295-f01a-b495-5013de6e4ddf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/d0/f2/03d0f2d1-6110-97ac-15a6-4cd8f05ee9be/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "tv9dt6po": {
       "app_name": "TrackMyTour",
@@ -5642,7 +5642,7 @@
         "tvos"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/ba/77/54ba77a5-ab9b-352c-88d2-0fe0bbb255fe/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/22/e8/0e22e866-dfac-e00c-2c9d-2f653af3fd67/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "Z4GkEGfR": {
       "app_name": "Unionistas CF",
@@ -5953,7 +5953,7 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl.",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -6353,7 +6353,7 @@
         "ios"
       ],
       "last_modify": "2026-05-12",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/ad/2c/4bad2ce6-e241-0eda-e1e7-eebc41d91cea/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/2e/a5/b62ea583-c86e-657a-7ee1-a4c03cb2a887/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "wA5dBeFr": {
       "app_name": "喵滴-强大Markdown编辑器、笔记本、日记、待办",
@@ -6411,7 +6411,7 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -6531,7 +6531,7 @@
         "ios"
       ],
       "last_modify": "2026-04-20",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/47/95/c9479525-db04-56bd-5a0a-136c3a5f99e8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/d7/f7/45d7f76e-c475-7297-6790-38a19edf94d3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "A0HM2av9": {
       "app_name": "百度网盘 HD",
@@ -6558,7 +6558,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/99/6c/3f996c15-1b0d-50cf-b579-a0408f8b2cfe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/7d/64/de7d6457-a754-3c14-d51f-acd5ae9f8cfa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/120x120bb-80.png"
     },
     "0x2bROvq": {
       "app_name": "石头阅读",
@@ -6648,7 +6648,7 @@
         "ios"
       ],
       "last_modify": "2026-01-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/18/7a/1d187ae5-cc60-a9ed-8456-5f1c270e425b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/12/c7/3e12c7f0-e2e5-fdd4-ea37-3af5eaeb0c4e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "P7p592l7": {
       "app_name": "讯飞输入法",
@@ -6684,7 +6684,7 @@
         "ios"
       ],
       "last_modify": "2026-09-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/76/e2/8c76e239-08b4-303f-d80d-0506c7b19738/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4e/02/034e025e-77c8-35bc-2a12-d198fafd0ea6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/120x120bb-80.png"
     },
     "Bh2Bo9ab": {
       "app_name": "豆瓣阅读",
@@ -6719,7 +6719,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/ab/b4/31abb4f1-7a1f-bd6c-7c4a-c00854e4218f/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/1d/db/a81ddb72-6e37-56d2-ef3e-080f015b9d20/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/120x120bb-80.png"
     },
     "ckShCX1T": {
       "app_name": "酷我音乐-好音质用酷我",
@@ -6728,7 +6728,7 @@
         "ios"
       ],
       "last_modify": "2026-01-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/ab/b4/31abb4f1-7a1f-bd6c-7c4a-c00854e4218f/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/1d/db/a81ddb72-6e37-56d2-ef3e-080f015b9d20/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/120x120bb-80.png"
     },
     "IOgbaxds": {
       "app_name": "酷狗概念版-酷狗音乐畅听过亿歌曲",
@@ -6765,7 +6765,7 @@
         "ios"
       ],
       "last_modify": "2026-12-29",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/5a/32/e15a3204-1dbe-d70f-0c63-25957860587f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/6a/51/f56a51b0-58e5-0cfb-ff10-5c4c3cd59e45/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "yi8oG8bi": {
       "app_name": "阿里云盘",
@@ -6805,11 +6805,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-12-26",
+      "last_modify": "2026-12-30",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/84/10/52841071-c3d5-64bc-367e-b7cccc6a3beb/App_Icon-marketing.lsr/120x120bb-80.png"
     },
     "8uVQrfHu": {
@@ -6936,7 +6936,7 @@
         "macos"
       ],
       "last_modify": "2026-12-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/48/f5/e848f570-a420-1c4b-9ce7-158c34db5119/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/bf/b5/f6bfb5c9-fd08-67cb-b590-be79aeb4c4af/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "In6e3GcJ": {
       "app_name": "Infltr - Infinite Filters",
@@ -6945,7 +6945,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/01/ee/4101ee1e-b7ee-17dd-09d4-467c667ffe6b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/76/32/74763254-7436-6ee1-b727-b496d5be004a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -7048,7 +7048,7 @@
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey AI Keyboard",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7248,11 +7248,11 @@
     },
     "b9jMyOWt": {
       "app_name": "Reddit",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-29",
+      "last_modify": "2026-12-30",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/7a/32/837a32df-f233-7d2c-ec14-aba72bb42b9b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "p7hGbZUR": {
@@ -7371,7 +7371,7 @@
         "ios"
       ],
       "last_modify": "2026-12-28",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/b7/43/eeb743a3-cddd-5675-d82c-04ca92979b26/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/bc/79/c8bc796e-b459-7dad-4674-b317707ed1fd/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/120x120bb-80.png"
     },
     "406CXlN8": {
       "app_name": "微信输入法",
@@ -7389,7 +7389,7 @@
         "ios"
       ],
       "last_modify": "2026-11-21",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/6a/5e/ad6a5e26-329f-f5e0-f9d5-34118ef3ca13/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/11/83/951183df-8822-86b8-9de0-352a4210f106/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "TX83Mn7J": {
       "app_name": "知乎",
