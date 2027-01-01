@@ -1280,7 +1280,7 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -2650,11 +2650,11 @@
     },
     "gPYINGCJ": {
       "app_name": "Keka",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-28",
+      "last_modify": "2027-01-01",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/f7/e6/56f7e6fc-a5d0-9faf-2d67-48714c7bcb0d/Keka-iOS-Smile-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "VnGZhjsZ": {
@@ -3021,7 +3021,7 @@
         "macos"
       ],
       "last_modify": "2026-12-25",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/b7/a1/f8b7a129-c9ca-3ab3-6c46-e1ed56bb29d7/AppIcon-0-0-85-220-0-0-5-0-2x-0-0-0.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/0a/d8/410ad8ea-3f35-fa9c-7a4f-f2dae6031df1/AppIcon-0-0-85-220-0-0-5-0-2x-0-0-0.png/120x120bb-80.png"
     },
     "nnDAn7ZH": {
       "app_name": "Meow (Clash)",
@@ -4083,7 +4083,7 @@
         "ios"
       ],
       "last_modify": "2026-07-07",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/27/f8/3927f818-7bc1-947b-e7a4-03cd489218a6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/84/0a/4f840aaa-132a-7db2-21b4-7ddbd57d1c89/AppIcon-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "GiTMzX3I": {
       "app_name": "Proton Pass - Password Manager",
@@ -4792,7 +4792,7 @@
         "ios"
       ],
       "last_modify": "2025-12-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/a2/ad/43a2ad2b-6b59-eccb-4ba8-981e4f432362/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/a4/d5/06a4d510-db40-bde3-e25d-f76536cc7d13/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/120x120bb-80.png"
     },
     "tCeANbZi": {
       "app_name": "Sleep Cycle - Tracker & Sounds",
@@ -5508,7 +5508,7 @@
         "ios"
       ],
       "last_modify": "2026-12-30",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/dc/9c/09dc9c4d-c596-a71c-e484-252a74cd6932/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/aa/36/e9aa369a-a321-928a-de02-e3d248ff94c9/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/120x120bb-80.png"
     },
     "nTNSXGV3": {
       "app_name": "Tumblr",
@@ -7031,29 +7031,29 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-18",
+      "last_modify": "2027-01-01",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/0a/a7/4a0aa72b-5716-fba3-8627-c29f2452ca28/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/120x120bb-80.png"
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31",
+      "last_modify": "2027-01-01",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/86/c2/0186c2c3-c5df-cdfc-8f78-48a0eece0748/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey AI Keyboard",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-30",
+      "last_modify": "2027-01-01",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/6f/38/7b6f3813-c271-9929-da22-27e0b1511989/AppIcon-0-1x_U007epad-0-1-0-sRGB-0-0-0-85-220-0.png/120x120bb-80.png"
     },
     "hw76phYi": {
@@ -7067,7 +7067,7 @@
     },
     "qC1ZnReJ": {
       "app_name": "Minecraft Preview",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
@@ -7227,15 +7227,15 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/a2/35/91a23564-6189-9bef-9328-8403b63358ae/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/8e/10/b88e10f2-7737-3d3e-bbb2-2cbfaf00027d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31",
+      "last_modify": "2027-01-01",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/08/cd/0e08cd52-5e30-a0b3-eaa0-fd0d89020d32/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "kBS5mVao": {
