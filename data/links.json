@@ -1524,12 +1524,12 @@
     },
     "ynrJI46U": {
       "app_name": "Feedbin",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-01",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/49/26/5949267b-928b-06eb-f05c-28191e2b2e54/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "last_modify": "2027-01-02",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/bd/be/89bdbe1d-8307-8eaa-5f05-4f527bfa29a0/feedbin-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "ceqvetXz": {
       "app_name": "Feedelio",
@@ -1560,11 +1560,11 @@
     },
     "YBFNq1bw": {
       "app_name": "Feeds - All the Web, One Feed",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-09",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/1d/68/0d1d68b5-aaaf-f765-994a-29165c3b232a/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/120x120bb-80.png"
     },
     "ixRrWfQL": {
@@ -2650,11 +2650,11 @@
     },
     "gPYINGCJ": {
       "app_name": "Keka",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/f7/e6/56f7e6fc-a5d0-9faf-2d67-48714c7bcb0d/Keka-iOS-Smile-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "VnGZhjsZ": {
@@ -4568,7 +4568,7 @@
         "macos"
       ],
       "last_modify": "2026-08-19",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/2d/3a/bd2d3abc-a214-c446-f4c3-5da9f884ce25/AppIcon-0-0-85-220-0-3-0-2x.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/37/61/363761fa-f78b-1135-8455-1137bfbc21cc/AppIcon-0-0-85-220-0-3-0-2x.png/120x120bb-80.png"
     },
     "Nf1dKOBG": {
       "app_name": "Screen Mirroring - 1001 TVs",
@@ -6608,11 +6608,11 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 好内容多品类随心看",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-28",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/b2/22/87b222c3-5da0-df65-cdd4-81ad858f568f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "G08IwVFs": {
@@ -6901,7 +6901,7 @@
         "ios"
       ],
       "last_modify": "2026-12-23",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/0a/e0/050ae05b-97ff-2919-cca9-65408b1da590/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/ca/f5/2ccaf58c-7d9f-b0ae-a959-0b2570adb3ff/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/120x120bb-80.png"
     },
     "y4etT8Ht": {
       "app_name": "Portfolio Tracker: Finance Bay",
@@ -6946,7 +6946,7 @@
         "ios"
       ],
       "last_modify": "2026-11-24",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/b4/0d/83b40d4d-c84e-2830-d97e-f44b23388390/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/22/a1/4922a19e-2a1f-eba3-b36b-4583850699a8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/120x120bb-80.png"
     },
     "97i7KM8O": {
       "app_name": "iSH Shell",
@@ -7004,20 +7004,20 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop",
-      "status": "F",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-12-31",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/b2/99/29b299ef-f566-73e5-72c3-40ead19977b3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
-    },
-    "eHAKJBtM": {
-      "app_name": "Microsoft Copilot",
       "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31",
+      "last_modify": "2027-01-02",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/b2/99/29b299ef-f566-73e5-72c3-40ead19977b3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/120x120bb-80.png"
+    },
+    "eHAKJBtM": {
+      "app_name": "Microsoft Copilot",
+      "status": "F",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7c/dd/537cddce-669d-2545-60e0-07956cf334bc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/120x120bb-80.png"
     },
     "LtgPLzrQ": {
@@ -7031,29 +7031,29 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/0a/a7/4a0aa72b-5716-fba3-8627-c29f2452ca28/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/120x120bb-80.png"
     },
     "a9Ef0N3g": {
       "app_name": "Microsoft PowerPoint",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/86/c2/0186c2c3-c5df-cdfc-8f78-48a0eece0748/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/120x120bb-80.png"
     },
     "yhIhAvjp": {
       "app_name": "Microsoft SwiftKey AI Keyboard",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/6f/38/7b6f3813-c271-9929-da22-27e0b1511989/AppIcon-0-1x_U007epad-0-1-0-sRGB-0-0-0-85-220-0.png/120x120bb-80.png"
     },
     "hw76phYi": {
@@ -7227,7 +7227,7 @@
         "tvos"
       ],
       "last_modify": "2026-11-22",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/8e/10/b88e10f2-7737-3d3e-bbb2-2cbfaf00027d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/05/da/1505dab0-a2c2-3549-90bf-608f68cfd9e7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet: More than Flashcards",
@@ -7331,11 +7331,11 @@
     },
     "l72L1OK3": {
       "app_name": "waipu.tv - Live TV Streaming",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/48/1e/4c481ea1-a077-7e2f-ca21-9943dc5108cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/120x120bb-80.png"
     },
     "oscYikr0": {
@@ -7376,11 +7376,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27",
+      "last_modify": "2027-01-02",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/c1/70/5cc17065-0304-5a07-a0df-7fd065211111/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/120x120bb-80.png"
     },
     "GgBqXAqm": {
